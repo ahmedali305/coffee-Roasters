@@ -35,7 +35,7 @@
         </div>
         <!-- div 2 -->
         <div
-          class="bg-[url('./photos/Bitmap.png')] rounded-md bg-no-repeat bg-center lg:bg-cover  pl-6 py-24 text-center md:text-start md:pl-7 lg:py-28 lg:pl-20 relative overflow-hidden"
+          class="bg-[url('./photos/Bitmap.png')] rounded-md bg-no-repeat bg-center lg:bg-cover pl-6 py-24 text-center md:text-start md:pl-7 lg:py-28 lg:pl-20 relative overflow-hidden"
         >
           <!-- empty -->
           <div
@@ -66,11 +66,10 @@
         </div>
       </div>
     </header>
-    <!-- end ............. -->
+    <!-- end ............................ -->
+
     <!-- about us -->
-    <section
-      class="flex justify-center items-center "
-    >
+    <section class="flex justify-center items-center">
       <div
         class="container relative h-144.25 w-[calc(100%-32px)] md:w-[calc(100%-64px)] max-w-7xl bg-gray-700 rounded-lg flex flex-col text-center items-center"
       >
@@ -161,59 +160,114 @@
         </div>
       </div>
     </section>
-    <!-- end .............. -->
-    <section class="flex justify-center mt-188 md:mt-100.75 lg:mt-59.25 bg-red-600">
-  <div
-    class="container relative bg-amber-300 w-[calc(100%-32px)] md:w-[calc(100%-64px)] max-w-277.5 text-center"
-  >
-    <h1
-      class="font-black font-[Fraunces] text-[40px] md:text-[112px] lg:text-[182px]
-             leading-[100%] bg-linear-to-b from-[#83888F] to-[#F7F6F2]
-             bg-clip-text text-transparent"  
-    >
-      our collection
-    </h1>
-<!-- cards -->
- <div class="flex gap-8 absolute top-32 flex-col lg:flex-row">
-  <!-- 1 -->
-   <div class=" bg-fuchsia-500 flex  gap-12 flex-col md:flex-row lg:flex-col">
-    <img class="w-63.25 h-48.25 " src="photos/Coffee01.png" alt="coffee1">
-    <!-- text  -->
-     <div class="flex flex-col gap-6 items-center justify-center">
-      <h2 class="font-black text-[Fraunces] text-[24px] leading-[150%]">Gran Espresso</h2>
-    <p class="leading-[160%] text-[Barlow]">Light and flavorful blend with cocoa and black pepper for an intense experience.</p> 
-    </div>
-   </div>
-  <!-- 2 -->
-   <div class=" bg-fuchsia-500 flex  gap-12 flex-col md:flex-row lg:flex-col">
-    <img class="w-63.25 h-48.25 " src="photos/Coffee01.png" alt="coffee1">
-    <!-- text  -->
-      <div class="flex flex-col gap-6 items-center justify-center">
-      <h2 class="font-black text-[Fraunces] text-[24px] leading-[150%]">Gran Espresso</h2>
-    <p class="leading-[160%] text-[Barlow]">Light and flavorful blend with cocoa and black pepper for an intense experience.</p> 
-    </div>
-   </div>
-  <!-- 3 -->
-   <div class=" bg-fuchsia-500 flex  gap-12 flex-col md:flex-row lg:flex-col">
-    <img class="w-63.25 h-48.25 " src="photos/Coffee01.png" alt="coffee1">
-    <!-- text  -->
-       <div class="flex flex-col gap-6 items-center justify-center">
-      <h2 class="font-black text-[Fraunces] text-[24px] leading-[150%]">Gran Espresso</h2>
-    <p class="leading-[160%] text-[Barlow]">Light and flavorful blend with cocoa and black pepper for an intense experience.</p> 
-    </div>
-   </div>
-  <!-- 4 -->
-   <div class=" bg-fuchsia-500 flex  gap-12 flex-col md:flex-row lg:flex-col">
-    <img class="w-63.25 h-48.25 " src="photos/Coffee01.png" alt="coffee1">
-    <!-- text  -->
-       <div class="flex flex-col gap-6 items-center justify-center">
-      <h2 class="font-black text-[Fraunces] text-[24px] leading-[150%]">Gran Espresso</h2>
-    <p class="leading-[160%] text-[Barlow]">Light and flavorful blend with cocoa and black pepper for an intense experience.</p> 
-    </div>
-   </div>
- </div>
+    <!-- end ............................ -->
 
-  </div>
-</section>
+    <!-- collection -->
+    <section class="flex justify-center mt-188 md:mt-100.75 lg:mt-59.25">
+      <div
+        class="container relative w-[calc(100%-64px)] md:w-[calc(100%-128px)] lg:w-[calc(100%-48px)] lg:max-w-277.5 max-w-277.5 text-center"
+      >
+        <h1
+          class="font-black font-[Fraunces] text-[clamp(40px,min(18.32vw-28.7px,14.6vw),182px)] leading-[100%] bg-linear-to-b from-[#83888F] to-[#F7F6F2] bg-clip-text text-transparent"
+        > 
+        <!-- clamp جربت قيم كتير لحد مستخدمت مساعده -->
+          our collection
+        </h1>
+        <!-- cards -->
+        <div
+          class="absolute left-0 w-full top-full md:top-10 lg:top-32 flex gap-8 md:gap-6 lg:gap-8 flex-col lg:flex-row"
+        >
+          <!-- 1 -->
+          <div
+            class="flex gap-6 md:gap-8 lg:gap-12 flex-col md:flex-row lg:flex-col items-center md:items-stretch lg:flex-1 lg:min-w-0"
+          >
+            <img
+              class="w-63.25 lg:w-full h-48.25 object-cover"
+              src="photos/Coffee01.png"
+              alt="coffee1"
+            />
+            <!-- text  -->
+            <div
+              class="flex flex-col gap-6 items-center md:items-start lg:items-center justify-center text-center md:text-start lg:text-center md:py-10 md:pr-29.5 lg:py-0 lg:pr-0"
+            >
+              <h2 class="font-black font-[Fraunces] text-[24px] leading-[150%]">
+                Gran Espresso
+              </h2>
+              <p class="leading-[160%] font-[Barlow]">
+                Light and flavorful blend with cocoa and black pepper for an
+                intense experience.
+              </p>
+            </div>
+          </div>
+          <!-- 2 -->
+          <div
+            class="flex gap-6 md:gap-8 lg:gap-12 flex-col md:flex-row lg:flex-col items-center md:items-stretch lg:flex-1 lg:min-w-0"
+          >
+            <img
+              class="w-63.25 lg:w-full h-48.25 object-cover"
+              src="photos/Coffee02.png"
+              alt="coffee2"
+            />
+            <!-- text  -->
+            <div
+              class="flex flex-col gap-6 items-center md:items-start lg:items-center justify-center text-center md:text-start lg:text-center md:py-10 md:pr-29.5 lg:py-0 lg:pr-0"
+            >
+              <h2 class="font-black font-[Fraunces] text-[24px] leading-[150%]">
+                Planalto
+              </h2>
+              <p class="leading-[160%] font-[Barlow]">
+                Brazilian dark roast with rich and velvety body, and hints of
+                fruits and nuts.
+              </p>
+            </div>
+          </div>
+          <!-- 3 -->
+          <div
+            class="flex gap-6 md:gap-8 lg:gap-12 flex-col md:flex-row lg:flex-col items-center md:items-stretch lg:flex-1 lg:min-w-0"
+          >
+            <img
+              class="w-63.25 lg:w-full h-48.25 object-cover"
+              src="photos/Coffee03.png"
+              alt="coffee3"
+            />
+            <!-- text  -->
+            <div
+              class="flex flex-col gap-6 items-center md:items-start lg:items-center justify-center text-center md:text-start lg:text-center md:py-10 md:pr-29.5 lg:py-0 lg:pr-0"
+            >
+              <h2 class="font-black font-[Fraunces] text-[24px] leading-[150%]">
+                Piccollo
+              </h2>
+              <p class="leading-[160%] font-[Barlow]">
+                Mild and smooth blend featuring notes of toasted almond and
+                dried cherry.
+              </p>
+            </div>
+          </div>
+          <!-- 4 -->
+          <div
+            class="flex gap-6 md:gap-8 lg:gap-12 flex-col md:flex-row lg:flex-col items-center md:items-stretch lg:flex-1 lg:min-w-0"
+          >
+            <img
+              class="w-63.25 lg:w-full h-48.25 object-cover"
+              src="photos/Coffee04.png"
+              alt="coffee4"
+            />
+            <!-- text  -->
+            <div
+              class="flex flex-col gap-6 items-center md:items-start lg:items-center justify-center text-center md:text-start lg:text-center md:py-10 md:pr-29.5 lg:py-0 lg:pr-0"
+            >
+              <h2 class="font-black font-[Fraunces] text-[24px] leading-[150%]">
+                Danche
+              </h2>
+              <p class="leading-[160%] font-[Barlow]">
+                Ethiopian hand-harvested blend densely packed with vibrant fruit
+                notes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end........................... -->
   </body>
 </html>

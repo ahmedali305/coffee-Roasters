@@ -11,7 +11,8 @@
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/style.css" />
-    <title>coffeeroasters</title>
+    <link rel="shortcut icon" href="photos/Icons/fav.svg" type="image/x-icon" />
+    <title>CoffeeShop</title>
   </head>
   <body class="bg-neutral-50">
     <!-- header  -->
@@ -276,31 +277,37 @@
         class="w-[calc(100%-64px)] md:w-[calc(100%-128px)] lg:w-[calc(100%-48px)] lg:max-w-277.5 max-w-277.5"
       >
         <!-- div 1 -->
-        <div class="flex flex-col gap-20 pr-15.75 pb-16">
+        <div
+          class="flex flex-col text-center md:text-start gap-16 md:gap-20 md:pr-0 lg:pr-15.75 pb-16"
+        >
           <h3
             class="font-black font-[Fraunces] text-[24px] leading-[150%] text-neutral-500"
           >
             How it works
           </h3>
-          <div class="relative w-198.25">
+          <div
+            class="relative hidden md:block w-full md:w-[clamp(29rem,60vw,49.5rem)]"
+          >
             <img src="photos/Path 2.svg" alt="path" />
             <div class="flex justify-between translate-y-[-50%]">
               <img src="photos/Oval.svg" alt="oval1" />
-              <img src="photos/Oval.svg" alt="oval1" />
-              <img src="photos/Oval.svg" alt="oval1" />
+              <img src="photos/Oval.svg" alt="oval2" />
+              <img src="photos/Oval.svg" alt="oval3" />
             </div>
           </div>
           <!-- items -->
-          <div class="flex justify-between gap-23 ">
+          <div
+            class="flex justify-between gap-10 md:gap-5 lg:gap-23 flex-col md:flex-row"
+          >
             <!-- 1 -->
-            <div class="flex flex-col flex-1 gap-10 ">
+            <div class="flex flex-col flex-1 gap-6 md:gap-10">
               <h2
                 class="font-black font-[Fraunces] text-[72px] leading-[100%] text-orange-200"
               >
                 01
               </h2>
               <h3
-                class="font-black font-[Fraunces] text-[32px] leading-[114%] text-neutral-900 w-65.5"
+                class="font-black font-[Fraunces] text-[32px] leading-[114%] text-neutral-900 md:max-w-65.5"
               >
                 Pick your coffee
               </h3>
@@ -311,7 +318,7 @@
               </p>
             </div>
             <!-- 2 -->
-            <div class="flex flex-col flex-1 gap-10 ">
+            <div class="flex flex-col flex-1 gap-6 md:gap-10">
               <h2
                 class="font-black font-[Fraunces] text-[72px] leading-[100%] text-orange-200"
               >
@@ -329,7 +336,7 @@
               </p>
             </div>
             <!-- 3 -->
-            <div class="flex flex-col flex-1 gap-10 ">
+            <div class="flex flex-col flex-1 gap-6 md:gap-10">
               <h2
                 class="font-black font-[Fraunces] text-[72px] leading-[100%] text-orange-200"
               >
@@ -349,11 +356,44 @@
           </div>
         </div>
         <!-- 2 -->
-        <button
-          class="font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
-          >Create your plan</
-        >
+        <div class="flex justify-center md:justify-start">
+          <button
+            class="font-black font-[Fraunces] text-[18px] leading-[140%] text-neutral-50 cursor-pointer bg-teal-600 py-4 px-8 rounded-md"
+          >
+            Create your plan
+          </button>
+        </div>
       </div>
     </section>
+    <!-- end ............................ -->
+
+    <!-- footer  -->
+    <footer
+      class="flex justify-center items-center mt-20 mb-6 md:mb-10 lg:mt-35"
+    >
+      <div
+        class="container w-[calc(100%-32px)] md:w-[calc(100%-64px)] max-w-7xl bg-gray-700 py-10 px-10.75 md:px-5 md:py-10.5 lg:px-20 lg:py-12 flex flex-col gap-6 md:flex-row md:gap-0 justify-between items-center"
+      >
+        <img class="w-[clamp(160px,18.5vw,237px)]" src="photos/Icons/Footer Logo.svg" alt="logo" />
+        <nav
+          class="flex flex-wrap justify-center gap-5 lg:gap-8.25 font-bold font-[Barlow] text-[12px] leading-[120%] tracking-[0.92px] uppercase text-neutral-500"
+        >
+          <a class="whitespace-nowrap" href="#">Home</a>
+          <a class="whitespace-nowrap" href="#">About Us</a>
+          <a class="whitespace-nowrap" href="#">Create Your Plan</a>
+        </nav>
+        <div class="flex justify-center items-center gap-5 lg:gap-6">
+          <a href="#"
+            ><img class="w-5 h-5 lg:w-6 lg:h-6" src="photos/Icons/facebook.svg" alt="Facebook"
+          /></a>
+          <a href="#"
+            ><img class="w-5 h-4 lg:w-6 lg:h-5" src="photos/Icons/twi.svg" alt="Twitter"
+          /></a>
+          <a href="#"
+            ><img class="w-5 h-5 lg:w-6 lg:h-6" src="photos/Icons/insta.svg" alt="Instagram"
+          /></a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
